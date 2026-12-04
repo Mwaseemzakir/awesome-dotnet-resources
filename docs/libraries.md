@@ -166,6 +166,7 @@ List of NuGet Packages and their purpose in .NET, so that you can choose the rig
 | | [App.Metrics](https://www.nuget.org/packages/App.Metrics/) | Real-time metrics and health reporting for .NET |
 | | [prometheus-net](https://www.nuget.org/packages/prometheus-net/) | Prometheus metrics instrumentation for .NET |
 | | [MiniProfiler.AspNetCore.Mvc](https://www.nuget.org/packages/MiniProfiler.AspNetCore.Mvc/) | Lightweight profiling widget in the page for ASP.NET Core |
+| | [LogBrew.AspNetCore](https://www.nuget.org/packages/LogBrew.AspNetCore/) | Error tracking and .NET application monitoring for ASP.NET Core, with request spans and logs linked to each issue |
 | **Health Checks** | [AspNetCore.HealthChecks.UI](https://www.nuget.org/packages/AspNetCore.HealthChecks.UI/) | UI dashboard for ASP.NET Core health check endpoints |
 | | [AspNetCore.HealthChecks.SqlServer](https://www.nuget.org/packages/AspNetCore.HealthChecks.SqlServer/) | Health check for SQL Server connectivity |
 | | [AspNetCore.HealthChecks.Redis](https://www.nuget.org/packages/AspNetCore.HealthChecks.Redis/) | Health check for Redis connectivity |
