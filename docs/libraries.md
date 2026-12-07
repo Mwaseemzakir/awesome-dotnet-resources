@@ -56,6 +56,7 @@ List of NuGet Packages and their purpose in .NET, so that you can choose the rig
 | | [NCrontab](https://www.nuget.org/packages/ncrontab/) | Lightweight cron expression parser and scheduler |
 | **Serialization** | [Newtonsoft.Json](https://www.nuget.org/packages/Newtonsoft.Json/) | The most widely used JSON library for .NET |
 | | [System.Text.Json](https://www.nuget.org/packages/System.Text.Json/) | High-performance built-in JSON library |
+| | [JsonSlim](https://www.nuget.org/packages/JsonSlim/) | Source-generated JSON deserialization with selective field extraction for .NET 10 and Native AOT |
 | | [MessagePack](https://www.nuget.org/packages/MessagePack/) | Extremely fast binary serialization for .NET |
 | | [Utf8Json](https://www.nuget.org/packages/Utf8Json/) | Fast JSON serializer that works directly on UTF-8 bytes |
 | | [YamlDotNet](https://www.nuget.org/packages/YamlDotNet/) | YAML parser and serializer for .NET |
