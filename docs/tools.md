@@ -12,6 +12,7 @@
 | **Database** | [Microsoft SQL Server](https://www.microsoft.com/en-us/sql-server/) | Microsoft's relational database platform |
 | | [Azure Data Studio](https://azure.microsoft.com/en-us/products/data-studio/) | Cross-platform database tool for SQL Server and Azure |
 | | [DBeaver](https://dbeaver.io/) | Universal database tool supporting many databases |
+| | [QuorumProof C# vs SQL Server Rounding Tester](https://quorumproof.com/tools/dotnet-bankers-rounding-tester/) | Free browser tool comparing C# decimal MidpointRounding.ToEven against SQL Server ROUND on half-cent amounts |
 | **API Testing** | [Postman](https://www.postman.com/) | API development and testing platform |
 | | [Bruno](https://www.usebruno.com/) | Fast, open-source API client |
 | | [Insomnia](https://insomnia.rest/) | Collaborative API design and testing tool |
