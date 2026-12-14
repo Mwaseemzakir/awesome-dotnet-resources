@@ -32,3 +32,4 @@
 | | [Azure DevOps](https://azure.microsoft.com/en-us/products/devops/) | Microsoft's complete DevOps platform |
 | **Cloud** | [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/) | Command-line tool for managing Azure resources |
 | | [Azure Portal](https://portal.azure.com/) | Web-based management console for Azure |
+| **Code Protection** | [ChaosProtector](https://chaosprotector.com/dotnet) | Post-build obfuscator and protector for .NET assemblies: renaming, control flow, IL virtualization, string encryption. Free plan, paid tiers |
