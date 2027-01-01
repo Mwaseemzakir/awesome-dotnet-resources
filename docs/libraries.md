@@ -75,6 +75,7 @@ List of NuGet Packages and their purpose in .NET, so that you can choose the rig
 | | [Mapperly](https://www.nuget.org/packages/Riok.Mapperly/) | Source-generator based mapper — zero runtime overhead |
 | | [TinyMapper](https://www.nuget.org/packages/TinyMapper/) | Lightweight object-to-object mapper |
 | | [ExpressionMapper](https://www.nuget.org/packages/ExpressMapper/) | Fast mapping library using compiled expressions |
+| | [AlephMapper](https://www.nuget.org/packages/AlephMapper/) | Source generator that turns handwritten mapping methods into EF Core projections |
 | **Fake Data** | [Bogus](https://www.nuget.org/packages/Bogus/) | Generates realistic fake data using the Faker.js API |
 | | [Faker.Net](https://www.nuget.org/packages/Faker.Net/) | Port of the Ruby Faker library for .NET |
 | **Authentication** | [Microsoft.AspNetCore.Authentication.JwtBearer](https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.JwtBearer/) | JWT bearer token authentication for ASP.NET Core |
